@@ -50,11 +50,11 @@
   <a-entity mindar-image-target="targetIndex:0"
           id="card-target"
           scale="2 2 2">
-  <a-video id="ar-video"
-           src="#video"
-           width="1"
-           height="1.8"
-           position="0 0 0.001"></a-video>
+ <a-entity id="ar-video"
+  geometry="primitive: circle; radius: 0.4"
+  material="src: #video; shader: flat"
+  position="0 0 0.001">
+</a-entity>
 </a-entity>
 
   </a-scene>
