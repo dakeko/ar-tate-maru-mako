@@ -77,8 +77,10 @@
 
     // 名刺を検出したら再生
     target.addEventListener('targetFound', () => {
-      video.play();
+    video.muted = false;
+    video.play();
     });
+
 
     // 名刺が外れたら停止・巻き戻し
     target.addEventListener('targetLost', () => {
