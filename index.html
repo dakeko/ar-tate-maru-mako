@@ -68,7 +68,8 @@
     // ボタンをタップしてからARスタート
     btn.addEventListener('click', () => {
       btn.style.display = 'none';
-      video.load();
+      video.pause();
+      video.currentTime = 0;
     });
 
     // 名刺を検出したら再生
