@@ -38,12 +38,14 @@
            device-orientation-permission-ui="enabled:false">
 
     <a-assets>
-     <video id="video"
+      <video id="video"
        src="assets/videos/mako.mp4"
        preload="metadata"
        playsinline
        webkit-playsinline
-       loop></video>
+       loop
+       muted></video>
+
     </a-assets>
 
     <a-camera position="0 0 0" look-controls="enabled:false"></a-camera>
@@ -66,11 +68,13 @@
     const btn = document.querySelector('#start-button');
 
     // ボタンをタップしてからARスタート
-    btn.addEventListener('click', () => {
+   btn.addEventListener('click', () => {
       btn.style.display = 'none';
+      video.muted = false;
       video.pause();
       video.currentTime = 0;
     });
+
 
     // 名刺を検出したら再生
     target.addEventListener('targetFound', () => {
